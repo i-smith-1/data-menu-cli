@@ -1,0 +1,12 @@
+[package]
+name = "data-menu-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+calamine = "0.25"
+crossterm = "0.28"
+polars = { version = "0.46", default-features = false, features = ["lazy", "csv", "json", "fmt", "strings", "dtype-full", "rows"] }
+ratatui = "0.29"
+rust_xlsxwriter = "0.79"
+thiserror = "2"
